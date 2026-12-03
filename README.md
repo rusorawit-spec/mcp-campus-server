@@ -29,5 +29,5 @@ git add test_requests.json openapi.yaml
 git commit -m "test: add JSON-RPC test requests and OpenAPI schema"
 
 # Connect and uploads up to GitHub
-git remote add origin https://github.com/<username-ของคุณ>/<ชื่อ-repo-ของคุณ>.git
+git remote add origin https://github.com[http://127.0.0.1:8000/mcp](http://127.0.0.1:8000/mcp)
 git push -u origin main
